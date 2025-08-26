@@ -1,0 +1,10 @@
+{
+  "name": "Texas Hold'em CRT 90s",
+  "short_name": "Holdem CRT",
+  "start_url": ".",
+  "display": "standalone",
+  "background_color": "#001a0e",
+  "theme_color": "#00ff88",
+  "description": "Poker Texas Hold'em retro noventero, estilo terminal CRT. Juega offline.",
+  "icons": []
+}
